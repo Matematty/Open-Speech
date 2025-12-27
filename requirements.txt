@@ -1,0 +1,4 @@
+# this are the neccesary installation for this app
+streamlit 
+pyttsx3
+gTTs
